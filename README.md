@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Mohamed Elabd 👋
 
-<!--
-**mohamedanwarelabd-sketch/mohamedanwarelabd-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Mechanical Engineering Student interested in Mechanical Design,
+Manufacturing, Production Engineering, Quality Engineering,
+Operations Research, and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+- Mechanical Design
+- Manufacturing and Production
+- CNC Machining
+- Quality Engineering
+- Operations Research
+- Data Science and Machine Learning
+
+## Featured Project
+
+**CNC Lathe Tool Flank Wear Prediction**
+
+A machine learning project using Python, SQL, and Regression
+to predict cutting tool wear from machining parameters.
+
+## Tools & Technologies
+
+- Python
+- Pandas
+- NumPy
+- SQL
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Git & GitHub
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-elabd-24b091441/)
